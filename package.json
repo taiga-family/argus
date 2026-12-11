@@ -34,7 +34,7 @@
         "@rollup/plugin-node-resolve": "16.0.3",
         "@rollup/plugin-typescript": "12.3.1",
         "@taiga-ui/eslint-plugin-experience-next": "0.574.0",
-        "@taiga-ui/prettier-config": "0.574.0",
+        "@taiga-ui/prettier-config": "0.575.0",
         "@types/adm-zip": "0.6.0",
         "@types/node": "22.20.7",
         "concurrently": "9.2.5",
