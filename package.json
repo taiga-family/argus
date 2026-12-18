@@ -30,7 +30,7 @@
         "@octokit/types": "16.0.0",
         "@probot/adapter-github-actions": "4.0.3",
         "@rollup/plugin-commonjs": "28.0.9",
-        "@rollup/plugin-json": "6.1.0",
+        "@rollup/plugin-json": "6.2.0",
         "@rollup/plugin-node-resolve": "16.0.3",
         "@rollup/plugin-typescript": "12.3.1",
         "@taiga-ui/eslint-plugin-experience-next": "0.576.0",
@@ -38,7 +38,7 @@
         "@types/adm-zip": "0.6.0",
         "@types/node": "22.20.7",
         "concurrently": "9.2.5",
-        "rollup": "4.69.3",
+        "rollup": "4.70.0",
         "smee-client": "2.0.4",
         "typescript": "5.9.3",
         "wait-on": "8.0.5"
