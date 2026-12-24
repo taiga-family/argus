@@ -31,7 +31,7 @@
         "@probot/adapter-github-actions": "4.0.3",
         "@rollup/plugin-commonjs": "28.0.9",
         "@rollup/plugin-json": "6.2.0",
-        "@rollup/plugin-node-resolve": "16.0.3",
+        "@rollup/plugin-node-resolve": "16.1.0",
         "@rollup/plugin-typescript": "12.3.1",
         "@taiga-ui/eslint-plugin-experience-next": "0.577.0",
         "@taiga-ui/prettier-config": "0.577.0",
